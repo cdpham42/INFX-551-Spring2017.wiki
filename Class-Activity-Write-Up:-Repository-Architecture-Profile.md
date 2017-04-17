@@ -5,9 +5,9 @@
 - API Availability: RESTful JSON API
 - Type of Data accepted: Any (Incl. tabular, image, doc, geospatial)
 
-**Major Strengths:** TBA
+**Major Strengths:** Large range of accepted and available data formats. Similarly varied types of data.
 
-**Major Weaknesses:** TBA
+**Major Weaknesses:** No standard or required formatting for dataset names, format, metadata, or description. Reliant on users for good practices.
 
 **Potential path to implementation:** TBA
 
@@ -18,8 +18,8 @@
 - API Availability: SWORD API, Search API, Data Access API, Native API
 - Type of Data accepted: Any (Incl. tabular, geospatial, astronomy, compressed files, image, SPSS)
 
-**Major Strengths:** TBA
+**Major Strengths:** Tailored for research and academia. Citation integration. Standard and formatted title and metadata for easy searching.
 
-**Major Weaknesses:** TBA
+**Major Weaknesses:** Narrow scope (research publications and related data). Not an extensive library for other subjects or datasets.
 
 **Potential path to implementation:** TBA
