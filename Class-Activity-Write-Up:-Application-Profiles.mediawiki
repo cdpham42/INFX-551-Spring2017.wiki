@@ -5,40 +5,46 @@ While the existing schema known as NetCDF is able to convey all necessary inform
 
 Our efforts to curate elements of the NetCDF schema will allow for our new dataset to be easily encoded in a Json format, although our ultimate goal is to convert said data into a comma delimited format. While creating new schemas exudes a lot of responsibility on the creator for maintaining its upkeep, our team believes that simplifying the already established NetCDF format will result in easily readable datasets without the added work of maintaining a new schema. Our schema will attempt to maintain its simplicity by having minimal rules, requiring only proper data units in the case of measurements, such as Celsius over Fahrenheit.
 
-Meteorological Data by Area:
-	Description:
-		Abstract: 
-			Format: String
-			Required: No
-			Example: “This data represents...”
-		Purpose:
-			Format: String
-			Required: No
-			Example: “This data could be used for...”
-	Axis Information:
-		Latitude:
-			Format: Float
-			Required: Yes
-			Example: 47.608013
-		Longitude:
-			Format: Float
-			Required: Yes
-			Example: -122.335167
-		Altitude (ft):
-			Format: Float
-			Required: Yes
-			Example: 518 
-		Time:
-			Format: DateTime (mm/dd/yyyy hh:mm:ss)
-			Required: Yes
-			Example: 06/17/2016 15:02:50
-	Physical Quantities:
-		Pressure (in):
-			Format: Float
-			Required: Yes
-			Example: 30.05
-		Temperature (Celcius):
-			Format: Float
-			Require: Yes
-			Example: 15
 
+Meteorological Data by Area:
+
+  1. Description:
+    1. Abstract: 
+      * Format: String
+      * Required: No
+      * Example: “This data represents...”
+    2. Purpose:
+      * Format: String
+      * Required: No
+      * Example: “This data could be used for...”
+
+
+  2. Axis Information:
+    1. Latitude:
+      * Format: Float
+      * Required: Yes
+      * Example: 47.608013
+    2.Longitude:
+      * Format: Float
+      * Required: Yes
+      * Example: -122.335167
+    3. Altitude (ft):
+      * Format: Float
+      * Required: Yes
+      * Example: 518 
+    4. Time:
+      * Format: DateTime (mm/dd/yyyy hh:mm:ss)
+      * Required: Yes
+      * Example: 06/17/2016 15:02:50
+
+
+
+  3. Physical Quantities:
+    1. Pressure (in):
+      * Format: Float
+      * Required: Yes
+      * Example: 30.05
+    2. Temperature (Celcius):
+      * Format: Float
+      * Require: Yes
+      * Example: 15
