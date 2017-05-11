@@ -10,7 +10,7 @@ We will require in the submission, at minimum: the data file(s), documentation, 
 
 Following submission, a curator will review the submission for required contents. They will then, from documentation, description, and/or metadata, extract relevant tags and information for the main CKAN page for the collection. CKAN will also allow for updates to collections, recording version history and date/time of creation and last update. 
 
-As all required files are in non-proprietary formats, they will be preserved to ensure persistence. To that end, long-term preservation will include ASCII formatting of quantitative data, and documentation in JSON and PDF/A.
+As all required files are in non-proprietary formats, they will be preserved to ensure persistence. To that end, long-term preservation will include ASCII formatting of quantitative data, and documentation in JSON and PDF/A (from ICPSR).
 
 #### Size
 
