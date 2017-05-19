@@ -15,5 +15,7 @@ Also include through steps for ETL of datasets (for getting NetCDF, transforming
 * Primarily, steps for transforming a NetCDF (ie Python script?)
 * Possible NetCDF to use: <a href=https://www.ncdc.noaa.gov/data-access/marineocean-data/extended-reconstructed-sea-surface-temperature-ersst-v4> NOAA Extended Reconstructed Sea Surface Temperature (ERSST) v4</a>
 
+Possible addition for project purpose: NOAA's use of FTP as the primary means of acquiring data files, which is not friendly with HTTP, so using a repository such as CKAN would simplify data access.
+
 
 
