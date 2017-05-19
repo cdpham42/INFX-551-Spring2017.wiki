@@ -13,6 +13,7 @@ Do we include items 6 & 7 from the deliverables? (Ingest, Transform, Licensing, 
 Also include through steps for ETL of datasets (for getting NetCDF, transforming to CSV)?
 * Grab a dataset and do example?
 * Primarily, steps for transforming a NetCDF (ie Python script?)
+* Possible NetCDF to use: <a href=https://www.ncdc.noaa.gov/data-access/marineocean-data/extended-reconstructed-sea-surface-temperature-ersst-v4> NOAA Extended Reconstructed Sea Surface Temperature (ERSST) v4</a>
 
 
 
