@@ -1,3 +1,15 @@
+Meeting with Nic:
+Task: document the process of transforming NetCDF to .csv
+this includes documenting actual process, in addition to the logic behind it
+1. Tie ETL into narrative
+including lessons from the class into the final project
+2. Potentially make a workflow Visio document
+3. Think about how we hand over document to Nic
+Github, -- with codeblock
+
+Think about how concepts from class tie into narrative as a whole...
+
+
 Narrative Report
 
 * Project definition, scope, purpose
